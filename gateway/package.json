@@ -1,0 +1,18 @@
+{
+  "name": "gateway",
+  "version": "1.0.0",
+  "description": "Simple API gateway with Consul service discovery",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "consul": "^1.2.0",
+    "dotenv": "^17.4.2",
+    "express": "^4.19.2",
+    "http-proxy-middleware": "^2.0.6",
+    "pino": "^10.3.1",
+    "pino-loki": "^3.0.0"
+  }
+}
